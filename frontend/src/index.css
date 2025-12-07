@@ -1,0 +1,58 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #f6f0ff;
+  color: #3d2d5c;
+}
+
+.container {
+  width: 80%;
+  margin: auto;
+  padding: 20px;
+}
+
+h1, h2 {
+  color: #5d3ea8;
+}
+
+input, select {
+  padding: 10px;
+  width: 250px;
+  border: 1px solid #bda8ff;
+  border-radius: 5px;
+  margin-right: 10px;
+  margin-bottom: 10px;
+}
+
+button {
+  background-color: #7b57d1;
+  border: none;
+  padding: 10px 15px;
+  color: white;
+  border-radius: 5px;
+  cursor: pointer;
+  margin-right: 10px;
+}
+
+button:hover {
+  background-color: #6841c2;
+}
+
+.table {
+  margin-top: 20px;
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.table th, .table td {
+  padding: 12px;
+  border-bottom: 1px solid #d7c7ff;
+}
+
+.delete-btn {
+  background-color: #e84c4c;
+}
+
+.delete-btn:hover {
+  background-color: #cc2f2f;
+}
